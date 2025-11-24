@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Akhirat - Portal Berita & Portofolio</title>
+    <meta name="description" content="Platform berita dan portofolio profesional dengan tema futuristik">
+    <meta name="keywords" content="berita, portofolio, teknologi, project akhirat">
+    <meta property="og:title" content="Project Akhirat - Portal Berita & Portofolio">
+    <meta property="og:description" content="Platform berita dan portofolio profesional dengan tema futuristik">
+    <meta name="twitter:title" content="Project Akhirat - Portal Berita & Portofolio">
+    <meta name="twitter:description" content="Platform berita dan portofolio profesional dengan tema futuristik">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #0B6EFE;
+            --secondary-color: #0A0F3C;
+            --accent-color: #00D9FF;
+            --bg-dark: #000000;
+            --text-light: #FFFFFF;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--bg-dark)] text-[var(--text-light)] font-sans;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-bold;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-semibold hover:bg-opacity-80 transition-all duration-300;
+        }
+        
+        .glow-blue {
+            box-shadow: 0 0 20px rgba(11, 110, 254, 0.5);
+        }
+        
+        .card-hover {
+            @apply transition-all duration-300 hover:transform hover:scale-105;
+        }
+    }
+
+    @layer utilities {
+        .text-glow {
+            text-shadow: 0 0 10px rgba(11, 110, 254, 0.8);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/HeroSection.js"></script>
+    <script type="text/babel" src="components/NewsPreview.js"></script>
+    <script type="text/babel" src="components/PortfolioPreview.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
